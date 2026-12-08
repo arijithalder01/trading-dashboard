@@ -1,7 +1,0 @@
-Date,Symbol,Direction,Session,Setup,R,Outcome,Followed Rules,Mistakes,Tags,Notes
-2026-08-03,NAS100,Long,New York AM,FVG retest,1.75,Win,TRUE,,"A+ setup","clean entry, held to target"
-2026-08-04,US30,Short,London,Turtle soup,-1,Loss,TRUE,,,"valid loss"
-2026-08-04,SPX500,Long,New York PM,Break & retest,-1,Loss,FALSE,"Moved stop; Revenge trade",,"tilted after the first loss"
-2026-08-05,GER40,Short,London,Liquidity sweep,0,BE,TRUE,,,
-"2026-08-06",UK100,Long,Asia,Session open drive,"3,25",Win,TRUE,,,"comma decimal test"
-2026-08-07,NAS100,Short,New York AM,OB continuation,(1.00),Loss,FALSE,Oversized,,"parenthesised negative"
